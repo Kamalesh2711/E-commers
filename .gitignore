@@ -1,0 +1,6 @@
+node_modules/
+.env
+.vscode/
+mongodb.log
+mongodb-linux-*.tgz
+mongodb-linux-*/
